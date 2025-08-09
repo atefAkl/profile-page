@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .profile-top {
+            width: 100%;
+            height: 250px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .profile-content {
+            width: 90%;
+            max-width: 1500px;
+            min-height: 100vh;
+            margin: -100px auto 0;
+        }
+
+        .profile-content>.row>.col {
+            height: 100%;
+        }
+
+        .profile-section-container {
+            border-radius: 0.5rem;
+            box-shadow: 0 0 10px 3px rgba(0, 0, 0, 0.1);
+            background: #fff;
+            width: 100%;
+            padding: 1rem;
+            height: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .profile-picture {
+            display: block;
+            height: 200px;
+            width: 200px;
+            overflow: hidden;
+            background-size: contain;
+            box-shadow: 3px 3px 6px 2px rgba(51, 51, 51, 0.884) inset;
+        }
+
+        p {
+            margin-bottom: 0;
+        }
+
+        #basic-info-section {}
+
+        #user-stats-section .profile-section-container {
+            width: 100%;
+            padding: 1rem;
+        }
+
+        #user-monitor-section .profile-section-container {
+            width: 100%;
+            padding: 1rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="profile-top" style="background-image: url('./top-bg.png');">
+
+    </div>
+    <div class="profile-content">
+        <div class="row">
+            <div id="basic-info-section" class="col col-12 col-md-4 col-lg-3" style="min-height: 100vh;">
+                <div class="profile-section-container">
+                    <div class="profile-picture rounded-circle" style="background-image: url('./profile-image.webp');">
+
+                    </div>
+
+                    <div class="profile-name" style="width: 100%;">
+                        <!-- full-width Dropdown menu for name -->
+                        <div class="dropdown text-center">
+                            <button class="btn btn-secondary dropdown-toggle py-0 my-2 fw-bold" type="button"
+                                id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+                                <b class="h3">John Doe</b>
+                            </button>
+                            <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                                <li><a class="dropdown-item" href="#">Change image</a></li>
+                                <li><a class="dropdown-item" href="#">change Password</a></li>
+                                <li><a class="dropdown-item" href="#">Edit Address</a></li>
+                                <hr class="dropdown-divider">
+
+                                <li><a class="dropdown-item" href="#">Logout</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="profile-role">
+                        <p>Web Developer</p>
+                    </div>
+                    <div class="profile-address">
+                        <b>Address:</b>
+                        <p>King Fahd St, Buraydah, El-Qassim, KSA</p>
+                    </div>
+                </div>
+                <div class="profile-section-container border-primary mt-2">
+                    <div class="text-start " style="width: 100%;">
+                        <b>Email:</b>
+                        <p>username@example.com</p>
+                        <b>Phone:</b>
+                        <p>+966 123 456 789</p>
+                        <b>Country:</b>
+                        <p>Kingdom of Saudi Arabia</p>
+                        <b>City:</b>
+                        <p>Buraydah</p>
+                        <b>Gender:</b>
+                        <p>Male</p>
+                        <b>Birth Date:</b>
+                        <p>1990-01-01</p>
+                        <b>Membership Date:</b>
+                        <p>2020-01-01</p>
+                        <b>Membership Type:</b>
+                        <p>Gold</p>
+                        <b>Membership Status:</b>
+                        <p>Active</p>
+                        <b>Membership Expiry Date:</b>
+                        <p>2025-01-01</p>
+                        <b>Membership Points:</b>
+                        <p>1000</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="user-stats-section" class="card col col-12 col-md-8 col-lg-9 col-xl-6 p-0">
+                <div class="card-header profile-section-container" style="box-shadow: none; padding-bottom: 0.5rem">
+                    <div class="nav nav-tabs card-header-tabs w-100" id="myTab" role="tablist">
+                        <button class="nav-link active" id="nav-stats-tab" data-bs-toggle="tab"
+                            data-bs-target="#nav-stats" type="button" role="tab" aria-controls="nav-stats"
+                            aria-selected="true">Statestics</button>
+                        <button class="nav-link" id="nav-home-tab" data-bs-toggle="tab" data-bs-target="#nav-home"
+                            type="button" role="tab" aria-controls="nav-home" aria-selected="false">Home</button>
+                        <button class="nav-link" id="nav-contact-tab" data-bs-toggle="tab" data-bs-target="#nav-contact"
+                            type="button" role="tab" aria-controls="nav-contact" aria-selected="false">Contact</button>
+                        <button class="nav-link" id="nav-setting-tab" data-bs-toggle="tab" data-bs-target="#nav-setting"
+                            type="button" role="tab" aria-controls="nav-setting" aria-selected="false">Setting</button>
+
+                    </div>
+                </div>
+
+                <div class="card-body tab-content" id="nav-tabContent">
+                    <div class="tab-pane fade show active" id="nav-stats" role="tabpanel"
+                        aria-labelledby="nav-stats-tab" tabindex="1">
+                        <h4 class="fw-bold">Statestics</h4>
+                        <!-- User Activity -->
+
+                        <h4>Receipts Created</h4>
+                    </div>
+                    <div class="tab-pane fade" id="nav-home" role="tabpanel" aria-labelledby="nav-home-tab"
+                        tabindex="0">Home</div>
+                    <div class="tab-pane fade" id="nav-contact" role="tabpanel" aria-labelledby="nav-contact-tab"
+                        tabindex="0">Contact</div>
+                    <div class="tab-pane fade" id="nav-setting" role="tabpanel" aria-labelledby="nav-setting-tab"
+                        tabindex="0">Setting</div>
+                </div>
+            </div>
+
+            <div id="user-monitor-section" class="col col-12 col-lg-3 h-100 d-none d-xl-block">
+                <div class="profile-section-container h-100">
+                    Content for profile monitor
+                </div>
+            </div>
+            <div id="user-monitor-section" class="col col-12 mt-2">
+                <div class="profile-section-container">
+                    Content for profile monitor
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js"
+        integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
